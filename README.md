@@ -36,6 +36,7 @@ Open `code/index.html` in any browser. No build step, no dependencies.
 - **Template-based generation** — parses natural language into structured component templates
 
 ## Related projects
+- [actionify](https://github.com/SolvoHQ/actionify) — Plain English to GitHub Actions YAML
 
 - [bolt.new](https://bolt.new) — AI-powered full-stack dev environment
 - [Lovable](https://lovable.dev) — AI frontend builder with editor
